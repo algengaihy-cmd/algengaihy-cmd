@@ -1,16 +1,21 @@
-## Hi there 👋
+# Mohamed Abdel Salam El-Gengehy
 
-<!--
-**algengaihy-cmd/algengaihy-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Civil engineer with about 10 years of experience in marine and coastal works, irrigation, and hydraulics. My MSc research focuses on seawater intrusion in coastal aquifers, including SEAWAT modelling.
 
-Here are some ideas to get you started:
+Based in Jinja, Uganda.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open tools
+
+I publish small, practical open-source tools for engineering work:
+
+- [seawat-coastal-toolkit](https://github.com/algengaihy-cmd/seawat-coastal-toolkit) — Python tools for SEAWAT coastal aquifer models: UCN reading, saltwater toe measurement, and salinity plotting.
+- [arabic-english-engineering-glossary](https://github.com/algengaihy-cmd/arabic-english-engineering-glossary) — Arabic–English engineering glossary data with a search API.
+- [lake-level-report-helper](https://github.com/algengaihy-cmd/lake-level-report-helper) — Daily lake-level summaries and plain-text reports.
+- [boq-quantity-calculator](https://github.com/algengaihy-cmd/boq-quantity-calculator) — Earthwork, concrete, and priced BOQ quantity calculations.
+
+## Interests
+
+- Coastal and marine engineering
+- Seawater intrusion and groundwater modelling (SEAWAT / MODFLOW)
+- Irrigation and hydraulics
+- Reproducible engineering calculations in Python
